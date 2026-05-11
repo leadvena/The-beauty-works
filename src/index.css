@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+
+  --color-gold-soft: #d4af37;
+  --color-rose-gold: #b76e79;
+  --color-blush: #efd3d7;
+  --color-cream: #f5f2ed;
+  --color-salon-ink: #2d2a2e;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-salon-ink font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.lux-shadow {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #b76e79 0%, #efd3d7 50%, #b76e79 100%);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-lux-fade {
+  animation: fade-in 1s ease-out forwards;
+}
